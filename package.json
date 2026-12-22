@@ -27,7 +27,7 @@
   "homepage": "https://github.com/NativeScript/ios-mobileprovision-finder#readme",
   "dependencies": {
     "chalk": "^5.2.0",
-    "plist": "^3.0.6",
+    "plist": "^5.0.1",
     "yargs": "^17.7.1"
   },
   "devDependencies": {
